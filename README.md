@@ -31,9 +31,11 @@ nothing and buys nothing.
 From the Poly A1 catalogue, by its link — no git and no account needed:
 
 ```
-/plugin marketplace add https://raw.githubusercontent.com/vadimchernets/poly-a1-plugins/main/.claude-plugin/marketplace.json
+/plugin marketplace add https://github.com/vadimchernets/poly-a1-plugins/releases/latest/download/marketplace.json
 /plugin install gatecall@poly-a1
 ```
+
+If that address does not answer, the same file is at `https://raw.githubusercontent.com/vadimchernets/poly-a1-plugins/main/.claude-plugin/marketplace.json`.
 
 Then say "set up the data rules for our company". The skill asks which folders are red and yellow, writes
 `company-ai-policy.json` (see `data/company-ai-policy.example.json`) and the permissions block.
