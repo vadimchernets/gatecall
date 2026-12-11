@@ -1,0 +1,30 @@
+{
+  "name": "Hausa",
+  "start_line": "gatecall: bayanin martaba {profiles}, manufar kamfani {policy}; manyan fayilolin ja {red} suna nan a kan wannan kwamfuta; makullai, lambobin kati, IBAN, lambobin shaida da jerin adireshi ko lambobin waya ana dakatar da su kafin su fita.",
+  "no_policy": "ba a rubuta ta ba tukuna (ka'idojin farko)",
+  "start_denied_route": "Wannan zaman yana gudana a kan {what}, wanda bayanin martaba {profile} bai yarda da shi ba: za a dakatar da kowane saƙo. Ka gaya wa mutumin, ka kuma fara Claude Code ba tare da shi ba.",
+  "start_local": "Wannan zaman yana gudana a kan samfuri a wannan kwamfuta ({host}): manyan fayilolin ja a buɗe suke gare shi, kuma babu abin da ke fita.",
+  "block_prompt": "gatecall ya dakatar da wannan saƙo kafin ya fita daga kwamfutar: {found}.",
+  "block_tool": "gatecall ya dakatar da wannan mataki kafin wani abu ya fita daga kwamfutar: {found}.",
+  "advice": "Cire waɗannan ko ka ɓoye su (haruffa huɗu na ƙarshe sun isa), ko ka yi wannan aiki a kan samfurin kamfanin da ke wannan kwamfuta (bayanin martaba na local-red na routecall).",
+  "red_path": "{path} yana cikin babban fayil na ja: abin da ke ciki yana nan a wannan kwamfuta, kuma taga ta ja ce ke karanta shi - samfuri a wannan kwamfuta, da ake buɗewa da bayanin martaba na local-red na routecall.",
+  "denied_route": "Wannan zaman yana gudana a kan {what}, wanda bayanin martaba {profile} bai yarda da shi ba.",
+  "denied_target": "Bayanin martaba {profile} bai yarda da {what} ba.",
+  "kimi": "Wakilin Kimi yana aiki ne kawai a cikin babban fayil na horo mai fayilolin motsa jiki, kuma {folder} ba haka yake ba: Kimi ba shi da maɓallin karatu-kawai.",
+  "grok": "Wakilin Grok yana aiki ne kawai a kan kwafin da aka tsabtace, kuma {folder} ba haka yake ba: umarnin kwafi na gatecall yana yin kwafi ba tare da manyan fayilolin ja da fayilolin makullai ba.",
+  "agy": "ba a taɓa ba agy izini ga komai ba: zai ci gaba da aiki a kowane zaman agy na gaba a wannan kwamfuta. Sanya rubutun a cikin tambayar kanta.",
+  "mark_by_person": "Mutum ne kaɗai ke yi wa babban fayil na horo alama: shi da kansa yake gudanar da umarnin yin alama, a tashar sa ta terminal.",
+  "fail_closed": "gatecall ya kasa duba wannan, kuma manufar kamfani tana neman a tsaya idan akwai shakka. Sake gwadawa sau ɗaya; idan ya maimaita, wanda ya kafa AI na kamfanin ya duba mujallar gatecall.",
+  "red_offline": "Taga ta ja tana aiki ba tare da intanet ba, kuma {what} zai kai wajen wannan kwamfuta. Yi wannan mataki a taga ta yau da kullum, ba tare da fayilolin ja ba.",
+  "own_file": "{path} na gatecall ne da kansa - mujallar dakatarwarsa da makullin mujallar kamfani - kuma gatecall kaɗai ke buɗe shi. Don ganin abin da aka dakatar, gudanar da umarnin mujalla na gatecall: yana nuna kowace dakatarwa, ba tare da ƙimomi ba.",
+  "own_output": "gatecall ya cire makullin mujallar kamfani daga wannan sakamako: gatecall kaɗai ke karanta shi. Sauran sakamakon yana kamar yadda matakin ya bayar.",
+  "kinds": {
+    "secret": "makulli ko tokin shiga",
+    "card": "lambar kati",
+    "iban": "asusun banki (IBAN)",
+    "national-id": "lambar shaida",
+    "email-batch": "jerin adiresoshin imel",
+    "phone-batch": "jerin lambobin waya"
+  },
+  "id_context": {}
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Bahasa Indonesia",
+  "start_line": "gatecall: profil {profiles}, kebijakan perusahaan {policy}; {red} folder merah tetap di komputer ini; kunci, nomor kartu, IBAN, nomor identitas, serta daftar alamat atau nomor telepon dihentikan sebelum keluar.",
+  "no_policy": "belum ditulis (aturan bawaan)",
+  "start_denied_route": "Sesi ini berjalan di {what}, yang tidak diizinkan oleh profil {profile}: setiap pesan akan dihentikan. Beri tahu orangnya, lalu jalankan Claude Code tanpa itu.",
+  "start_local": "Sesi ini berjalan di model pada komputer ini ({host}): folder merah terbuka untuknya, dan tidak ada yang keluar.",
+  "block_prompt": "gatecall menghentikan pesan ini sebelum keluar dari komputer: {found}.",
+  "block_tool": "gatecall menghentikan langkah ini sebelum ada yang keluar dari komputer: {found}.",
+  "advice": "Hapus atau samarkan ini (empat karakter terakhir sudah cukup), atau kerjakan ini di model milik perusahaan sendiri pada komputer ini (profil local-red dari routecall).",
+  "red_path": "{path} ada di folder merah: isinya tetap di komputer ini, dan jendela merah yang membacanya - model di komputer ini, dibuka dengan profil local-red dari routecall.",
+  "denied_route": "Sesi ini berjalan di {what}, yang tidak diizinkan oleh profil {profile}.",
+  "denied_target": "{what} tidak diizinkan oleh profil {profile}.",
+  "kimi": "Agen Kimi hanya bekerja di folder latihan berisi berkas contoh, dan {folder} bukan folder seperti itu: Kimi tidak punya sakelar hanya-baca.",
+  "grok": "Agen Grok hanya bekerja pada salinan yang sudah dibersihkan, dan {folder} bukan salinan seperti itu: perintah salin gatecall membuat salinan tanpa folder merah dan berkas kunci.",
+  "agy": "agy tidak pernah diberi izin untuk segalanya: izin itu akan berlaku di setiap sesi agy berikutnya di komputer ini. Taruh teksnya di dalam pertanyaan saja.",
+  "mark_by_person": "Hanya orang yang menandai folder latihan: ia menjalankan perintah penandaan sendiri, di terminalnya sendiri.",
+  "fail_closed": "gatecall tidak bisa memeriksa ini, dan kebijakan perusahaan meminta berhenti bila ragu. Coba sekali lagi; jika berulang, orang yang menyiapkan AI perusahaan perlu melihat jurnal gatecall.",
+  "red_offline": "Jendela merah bekerja tanpa jaringan, dan {what} akan sampai ke luar komputer ini. Kerjakan langkah ini di jendela biasa, tanpa berkas merah.",
+  "own_file": "{path} milik gatecall sendiri - jurnal penghentian dan kunci jurnal perusahaan - dan hanya gatecall yang membukanya. Untuk melihat apa yang dihentikan, jalankan perintah jurnal gatecall: perintah itu menampilkan setiap penghentian, tanpa nilainya.",
+  "own_output": "gatecall mengambil kunci jurnal perusahaan dari keluaran ini: hanya gatecall yang membacanya. Sisa keluaran tetap seperti yang diberikan langkah itu.",
+  "kinds": {
+    "secret": "sebuah kunci atau token",
+    "card": "nomor kartu",
+    "iban": "rekening bank (IBAN)",
+    "national-id": "nomor identitas",
+    "email-batch": "daftar alamat email",
+    "phone-batch": "daftar nomor telepon"
+  },
+  "id_context": {}
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Kiswahili",
+  "start_line": "gatecall: wasifu {profiles}, sera ya kampuni {policy}; folda nyekundu {red} zinabaki kwenye kompyuta hii; funguo, namba za kadi, IBAN, namba za vitambulisho na orodha za anwani au namba za simu husimamishwa kabla hazijatoka.",
+  "no_policy": "bado haijaandikwa (kanuni za msingi)",
+  "start_denied_route": "Kipindi hiki kinaendeshwa kwenye {what}, ambacho wasifu {profile} hauruhusu: kila ujumbe utasimamishwa. Mwambie mtu huyo, kisha anzisha Claude Code bila hicho.",
+  "start_local": "Kipindi hiki kinaendeshwa kwenye modeli iliyo kwenye kompyuta hii ({host}): folda nyekundu ziko wazi kwake, na hakuna kinachotoka.",
+  "block_prompt": "gatecall imesimamisha ujumbe huu kabla haujatoka kwenye kompyuta: {found}.",
+  "block_tool": "gatecall imesimamisha hatua hii kabla ya kitu chochote kutoka kwenye kompyuta: {found}.",
+  "advice": "Viondoe au vifiche (herufi nne za mwisho zinatosha), au fanya kazi hii kwenye modeli ya kampuni yenyewe iliyo kwenye kompyuta hii (wasifu wa local-red wa routecall).",
+  "red_path": "{path} iko kwenye folda nyekundu: maudhui yake yanabaki kwenye kompyuta hii, na dirisha jekundu ndilo linalolisoma - modeli iliyo kwenye kompyuta hii, inayofunguliwa kwa wasifu wa local-red wa routecall.",
+  "denied_route": "Kipindi hiki kinaendeshwa kwenye {what}, ambacho wasifu {profile} hauruhusu.",
+  "denied_target": "{what} haliruhusiwi na wasifu {profile}.",
+  "kimi": "Wakala wa Kimi hufanya kazi tu kwenye folda ya mafunzo yenye mafaili ya mazoezi, na {folder} si ya aina hiyo: Kimi haina swichi ya kusoma tu.",
+  "grok": "Wakala wa Grok hufanya kazi tu kwenye nakala iliyosafishwa, na {folder} si nakala ya aina hiyo: amri ya nakala ya gatecall hutengeneza nakala bila folda nyekundu na mafaili ya funguo.",
+  "agy": "agy haipewi kamwe ruhusa ya kila kitu: ingedumu katika kila kipindi kijacho cha agy kwenye kompyuta hii. Weka maandishi ndani ya swali lenyewe.",
+  "mark_by_person": "Ni mtu tu anayeweka alama kwenye folda ya mafunzo: yeye mwenyewe huendesha amri ya kuweka alama, kwenye terminali yake.",
+  "fail_closed": "gatecall haikuweza kukagua hili, na sera ya kampuni inaomba kusimama pale penye shaka. Jaribu tena mara moja; ikijirudia, aliyeweka AI ya kampuni aangalie jarida la gatecall.",
+  "red_offline": "Dirisha jekundu hufanya kazi bila mtandao, na {what} kingefika nje ya kompyuta hii. Fanya hatua hii kwenye dirisha la kawaida, bila mafaili mekundu.",
+  "own_file": "{path} ni ya gatecall yenyewe - jarida lake la kusimamisha na ufunguo wa jarida la kampuni - na ni gatecall pekee inayoifungua. Ili kuona kilichosimamishwa, endesha amri ya jarida ya gatecall: inaonyesha kila kusimamisha, bila thamani.",
+  "own_output": "gatecall imeondoa ufunguo wa jarida la kampuni kwenye matokeo haya: ni gatecall pekee inayousoma. Sehemu nyingine ya matokeo ni kama hatua ilivyotoa.",
+  "kinds": {
+    "secret": "ufunguo au tokeni",
+    "card": "namba ya kadi",
+    "iban": "akaunti ya benki (IBAN)",
+    "national-id": "namba ya kitambulisho",
+    "email-batch": "orodha ya anwani za barua pepe",
+    "phone-batch": "orodha ya namba za simu"
+  },
+  "id_context": {}
+}

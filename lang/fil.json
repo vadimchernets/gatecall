@@ -1,0 +1,30 @@
+{
+  "name": "Filipino",
+  "start_line": "gatecall: profile {profiles}, patakaran ng kumpanya {policy}; {red} pulang folder ang nananatili sa computer na ito; ang mga susi, numero ng card, IBAN, numero ng ID at listahan ng mga address o numero ng telepono ay hinihinto bago lumabas.",
+  "no_policy": "hindi pa naisusulat (ang mga default na patakaran)",
+  "start_denied_route": "Tumatakbo ang session na ito sa {what}, na hindi pinapayagan ng profile na {profile}: haharangin ang bawat mensahe. Sabihin sa tao, at simulan ang Claude Code nang wala nito.",
+  "start_local": "Tumatakbo ang session na ito sa isang modelo sa computer na ito ({host}): bukas sa kanya ang mga pulang folder, at walang lumalabas.",
+  "block_prompt": "Hinarang ng gatecall ang mensaheng ito bago ito lumabas sa computer: {found}.",
+  "block_tool": "Hinarang ng gatecall ang hakbang na ito bago may lumabas sa computer: {found}.",
+  "advice": "Alisin o takpan ang mga ito (sapat na ang huling apat na karakter), o gawin ang trabahong ito sa sariling modelo ng kumpanya sa computer na ito (ang local-red profile ng routecall).",
+  "red_path": "Nasa pulang folder ang {path}: nananatili sa computer na ito ang laman nito, at ang pulang window ang bumabasa nito - isang modelo sa computer na ito, na binubuksan gamit ang local-red profile ng routecall.",
+  "denied_route": "Tumatakbo ang session na ito sa {what}, na hindi pinapayagan ng profile na {profile}.",
+  "denied_target": "Hindi pinapayagan ng profile na {profile} ang {what}.",
+  "kimi": "Sa training folder lang na may mga practice file gumagana ang agent ng Kimi, at hindi ganoon ang {folder}: walang switch na read-only ang Kimi.",
+  "grok": "Sa nilinis na kopya lang gumagana ang agent ng Grok, at hindi ganoon ang {folder}: gumagawa ang copy command ng gatecall ng kopyang walang pulang folder at key file.",
+  "agy": "Hindi kailanman binibigyan ang agy ng pahintulot sa lahat ng bagay: mananatili ito sa bawat susunod na session ng agy sa computer na ito. Ilagay na lang ang teksto sa loob ng tanong.",
+  "mark_by_person": "Tao lang ang nagmamarka ng training folder: siya mismo ang magpapatakbo ng mark command sa sarili niyang terminal.",
+  "fail_closed": "Hindi ito nasuri ng gatecall, at hinihiling ng patakaran ng kumpanya na huminto kapag may duda. Subukan ulit nang isang beses; kung maulit, tingnan ng nag-set up ng AI ng kumpanya ang journal ng gatecall.",
+  "red_offline": "Gumagana nang walang network ang pulang window, at aabot sa labas ng computer na ito ang {what}. Gawin ang hakbang na ito sa karaniwang window, nang walang pulang file.",
+  "own_file": "Pag-aari mismo ng gatecall ang {path} - ang journal nito ng mga paghinto at ang journal key ng kumpanya - at gatecall lang ang nagbubukas nito. Para makita kung ano ang hinarang, patakbuhin ang journal command ng gatecall: ipinapakita nito ang bawat paghinto, nang walang mga halaga.",
+  "own_output": "Inalis ng gatecall ang journal key ng kumpanya sa output na ito: gatecall lang ang nakakabasa nito. Ang natitirang output ay kung ano ang ibinigay ng hakbang.",
+  "kinds": {
+    "secret": "isang susi o token",
+    "card": "isang numero ng card",
+    "iban": "isang bank account (IBAN)",
+    "national-id": "isang numero ng ID",
+    "email-batch": "isang listahan ng mga email address",
+    "phone-batch": "isang listahan ng mga numero ng telepono"
+  },
+  "id_context": {}
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Tiếng Việt",
+  "start_line": "gatecall: hồ sơ {profiles}, chính sách công ty {policy}; {red} thư mục đỏ ở lại trên máy tính này; khóa, số thẻ, IBAN, số giấy tờ tùy thân và danh sách địa chỉ hoặc số điện thoại sẽ bị chặn trước khi rời đi.",
+  "no_policy": "chưa được viết (quy tắc mặc định)",
+  "start_denied_route": "Phiên này đang chạy trên {what}, mà hồ sơ {profile} không cho phép: mọi tin nhắn sẽ bị chặn. Hãy báo cho người dùng và khởi động Claude Code mà không dùng nó.",
+  "start_local": "Phiên này đang chạy trên một mô hình ngay trên máy tính này ({host}): các thư mục đỏ được mở cho nó, và không có gì rời khỏi máy.",
+  "block_prompt": "gatecall đã chặn tin nhắn này trước khi nó rời khỏi máy tính: {found}.",
+  "block_tool": "gatecall đã chặn bước này trước khi có gì rời khỏi máy tính: {found}.",
+  "advice": "Hãy xóa hoặc che các mục này (giữ lại bốn ký tự cuối là đủ), hoặc làm việc này trên mô hình riêng của công ty ngay trên máy tính này (hồ sơ local-red của routecall).",
+  "red_path": "{path} nằm trong thư mục đỏ: nội dung của nó ở lại trên máy tính này, và cửa sổ đỏ sẽ đọc nó - một mô hình trên máy tính này, mở bằng hồ sơ local-red của routecall.",
+  "denied_route": "Phiên này đang chạy trên {what}, mà hồ sơ {profile} không cho phép.",
+  "denied_target": "Hồ sơ {profile} không cho phép {what}.",
+  "kimi": "Tác nhân của Kimi chỉ làm việc trong thư mục huấn luyện chứa các tệp thực hành, và {folder} không phải loại đó: Kimi không có công tắc chỉ-đọc.",
+  "grok": "Tác nhân của Grok chỉ làm việc trên bản sao đã làm sạch, và {folder} không phải loại đó: lệnh sao chép của gatecall tạo ra bản sao không có thư mục đỏ và tệp khóa.",
+  "agy": "agy không bao giờ được cấp quyền cho mọi thứ: quyền đó sẽ còn hiệu lực trong mọi phiên agy sau này trên máy tính này. Hãy đặt văn bản ngay trong câu hỏi.",
+  "mark_by_person": "Chỉ con người mới đánh dấu thư mục huấn luyện: họ tự chạy lệnh đánh dấu trong terminal của mình.",
+  "fail_closed": "gatecall không kiểm tra được việc này, và chính sách công ty yêu cầu dừng lại khi không chắc. Hãy thử lại một lần; nếu lặp lại, người thiết lập AI cho công ty hãy xem nhật ký của gatecall.",
+  "red_offline": "Cửa sổ đỏ hoạt động không cần mạng, còn {what} sẽ đi ra ngoài máy tính này. Hãy làm bước này trong cửa sổ thường, không có các tệp đỏ.",
+  "own_file": "{path} là của chính gatecall - nhật ký các lần chặn và khóa nhật ký của công ty - và chỉ gatecall mới mở nó. Để xem điều gì đã bị chặn, hãy chạy lệnh nhật ký của gatecall: nó hiển thị mọi lần chặn, không kèm giá trị.",
+  "own_output": "gatecall đã lấy khóa nhật ký của công ty ra khỏi kết quả này: chỉ gatecall mới đọc nó. Phần còn lại của kết quả giữ nguyên như bước đó trả về.",
+  "kinds": {
+    "secret": "một khóa hoặc token",
+    "card": "một số thẻ",
+    "iban": "một tài khoản ngân hàng (IBAN)",
+    "national-id": "một số giấy tờ tùy thân",
+    "email-batch": "một danh sách địa chỉ email",
+    "phone-batch": "một danh sách số điện thoại"
+  },
+  "id_context": {}
+}
